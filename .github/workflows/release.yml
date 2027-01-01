@@ -241,7 +241,7 @@ jobs:
         shell: bash
         run: bash scripts/ci-apple-verify.sh
 
-      - uses: tauri-apps/tauri-action@1deb371b0cd8bd54025b384f1cd735e725c4060f # v1.0.0
+      - uses: tauri-apps/tauri-action@2bdb93444bec41549fade7826d20ae1631b599eb # v1.0.1
         env:
           # This repository's own token: the release is created right here.
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
